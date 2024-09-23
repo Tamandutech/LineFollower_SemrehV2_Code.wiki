@@ -1,0 +1,1 @@
+It features a 4-in-1 ESC controlling brushless motors to increase the down force, an 8-sensor array for precision line tracking. 
